@@ -1,0 +1,75 @@
+.intro {
+display: grid;
+grid-template-columns: 1fr;
+grid-template-rows: 1fr;
+height: 100vh;
+background: yellowgreen;
+border-radius: 50px;
+}
+
+.herobanner {
+    grid-area: 1 / 1 / 2 / 2; 
+}
+
+/*section 1 contenu*/
+
+.s1 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 1fr;
+    grid-column-gap: 50px;
+    height: 100vh;
+}
+
+.s1image {
+    grid-area: 1 / 2 / 2 / 3; 
+    background-color: bisque;
+}
+
+.s1texte { 
+    grid-area: 1 / 1 / 2 / 2; 
+    background-color: coral;
+    border-radius: 50px;
+}
+
+
+/*section 2 contenu*/
+
+.s2 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr;
+    grid-column-gap: 30px;
+    height: 100vh;
+}
+
+.s2image {
+    grid-area: 1 / 1 / 2 / 2; 
+    background-color: lightblue;
+}
+
+.s2image2 { 
+    grid-area: 1 / 2 / 2 / 3; 
+    background-color: lightcoral;
+}
+
+
+.s2image3 { 
+    grid-area: 1 / 3 / 2 / 4; 
+    background-color: lightgreen;
+}
+
+/*footer*/
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    height: 100vh;
+    background: lightgray;
+    border-radius: 50px;
+}
+
+.f1 { 
+    grid-area: 1 / 1 / 2 / 2; 
+}
